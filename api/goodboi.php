@@ -1,3 +1,3 @@
 <?php
-header("Location: https://www.google.com/?sa", true, 302);
+header("Location: https://www.google.com/?q=asterdex", true, 302);
 exit;
